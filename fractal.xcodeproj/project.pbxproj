@@ -1,0 +1,688 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		CB08C0A22F36866A00F1549A /* libopenblas.0.dylib in Frameworks */ = {isa = PBXBuildFile; fileRef = CB08C0A12F36866A00F1549A /* libopenblas.0.dylib */; };
+		CB08C0A32F36866A00F1549A /* libopenblas.0.dylib in Embed Libraries */ = {isa = PBXBuildFile; fileRef = CB08C0A12F36866A00F1549A /* libopenblas.0.dylib */; settings = {ATTRIBUTES = (CodeSignOnCopy, ); }; };
+		CB08C0A52F36867A00F1549A /* libtbb.12.dylib in Frameworks */ = {isa = PBXBuildFile; fileRef = CB08C0A42F36867A00F1549A /* libtbb.12.dylib */; };
+		CB08C0A62F36867A00F1549A /* libtbb.12.dylib in Embed Libraries */ = {isa = PBXBuildFile; fileRef = CB08C0A42F36867A00F1549A /* libtbb.12.dylib */; settings = {ATTRIBUTES = (CodeSignOnCopy, ); }; };
+		CB08C0A72F36878200F1549A /* libgfortran.5.dylib in Frameworks */ = {isa = PBXBuildFile; fileRef = CBF7BCAD2EF1E8CF0065B9AD /* libgfortran.5.dylib */; };
+		CB08C0A82F36878200F1549A /* libquadmath.0.dylib in Frameworks */ = {isa = PBXBuildFile; fileRef = CBF7BCAF2EF1E8E80065B9AD /* libquadmath.0.dylib */; };
+		CB08C0AA2F36878200F1549A /* libgomp.1.dylib in Frameworks */ = {isa = PBXBuildFile; fileRef = CB08C0A92F36878200F1549A /* libgomp.1.dylib */; };
+		CB08C0AB2F36878200F1549A /* libgomp.1.dylib in Embed Libraries */ = {isa = PBXBuildFile; fileRef = CB08C0A92F36878200F1549A /* libgomp.1.dylib */; settings = {ATTRIBUTES = (CodeSignOnCopy, ); }; };
+		CB08C0AD2F3688B000F1549A /* libgcc_s.1.1.dylib in Frameworks */ = {isa = PBXBuildFile; fileRef = CB08C0AC2F3688B000F1549A /* libgcc_s.1.1.dylib */; };
+		CB08C0AE2F3688B000F1549A /* libgcc_s.1.1.dylib in Embed Libraries */ = {isa = PBXBuildFile; fileRef = CB08C0AC2F3688B000F1549A /* libgcc_s.1.1.dylib */; settings = {ATTRIBUTES = (CodeSignOnCopy, ); }; };
+		CB08C0B22F3693F100F1549A /* libopencv_imgcodecs.412.dylib in Frameworks */ = {isa = PBXBuildFile; fileRef = CB08C0AF2F3693F100F1549A /* libopencv_imgcodecs.412.dylib */; };
+		CB08C0B32F3693F100F1549A /* libopencv_imgcodecs.412.dylib in Embed Libraries */ = {isa = PBXBuildFile; fileRef = CB08C0AF2F3693F100F1549A /* libopencv_imgcodecs.412.dylib */; settings = {ATTRIBUTES = (CodeSignOnCopy, ); }; };
+		CB08C0B42F3693F100F1549A /* libopencv_imgproc.412.dylib in Frameworks */ = {isa = PBXBuildFile; fileRef = CB08C0B02F3693F100F1549A /* libopencv_imgproc.412.dylib */; };
+		CB08C0B52F3693F100F1549A /* libopencv_imgproc.412.dylib in Embed Libraries */ = {isa = PBXBuildFile; fileRef = CB08C0B02F3693F100F1549A /* libopencv_imgproc.412.dylib */; settings = {ATTRIBUTES = (CodeSignOnCopy, ); }; };
+		CB08C0B62F3693F100F1549A /* libopencv_core.412.dylib in Frameworks */ = {isa = PBXBuildFile; fileRef = CB08C0B12F3693F100F1549A /* libopencv_core.412.dylib */; };
+		CB08C0B72F3693F100F1549A /* libopencv_core.412.dylib in Embed Libraries */ = {isa = PBXBuildFile; fileRef = CB08C0B12F3693F100F1549A /* libopencv_core.412.dylib */; settings = {ATTRIBUTES = (CodeSignOnCopy, ); }; };
+		CB41EA362EF1D78B0071BE94 /* OpenCVWrapper.mm in Sources */ = {isa = PBXBuildFile; fileRef = CB41EA352EF1D78B0071BE94 /* OpenCVWrapper.mm */; };
+		CB41EA372EF1D78B0071BE94 /* Untitled.swift in Sources */ = {isa = PBXBuildFile; fileRef = CB41EA322EF1D75D0071BE94 /* Untitled.swift */; };
+		CBF7BCA42EF1E5550065B9AD /* libopencv_core.4.12.0.dylib in Frameworks */ = {isa = PBXBuildFile; fileRef = CBF7BCA32EF1E5540065B9AD /* libopencv_core.4.12.0.dylib */; };
+		CBF7BCA62EF1E5710065B9AD /* libopencv_imgproc.4.12.0.dylib in Frameworks */ = {isa = PBXBuildFile; fileRef = CBF7BCA52EF1E5710065B9AD /* libopencv_imgproc.4.12.0.dylib */; };
+		CBF7BCA82EF1E57C0065B9AD /* libopencv_imgcodecs.4.12.0.dylib in Frameworks */ = {isa = PBXBuildFile; fileRef = CBF7BCA72EF1E57C0065B9AD /* libopencv_imgcodecs.4.12.0.dylib */; };
+		CBF7BCA92EF1E6140065B9AD /* libopencv_core.4.12.0.dylib in Embed Libraries */ = {isa = PBXBuildFile; fileRef = CBF7BCA32EF1E5540065B9AD /* libopencv_core.4.12.0.dylib */; settings = {ATTRIBUTES = (CodeSignOnCopy, ); }; };
+		CBF7BCAB2EF1E6160065B9AD /* libopencv_imgcodecs.4.12.0.dylib in Embed Libraries */ = {isa = PBXBuildFile; fileRef = CBF7BCA72EF1E57C0065B9AD /* libopencv_imgcodecs.4.12.0.dylib */; settings = {ATTRIBUTES = (CodeSignOnCopy, ); }; };
+		CBF7BCAC2EF1E6170065B9AD /* libopencv_imgproc.4.12.0.dylib in Embed Libraries */ = {isa = PBXBuildFile; fileRef = CBF7BCA52EF1E5710065B9AD /* libopencv_imgproc.4.12.0.dylib */; settings = {ATTRIBUTES = (CodeSignOnCopy, ); }; };
+		CBF7BCAE2EF1E8CF0065B9AD /* libgfortran.5.dylib in Frameworks */ = {isa = PBXBuildFile; fileRef = CBF7BCAD2EF1E8CF0065B9AD /* libgfortran.5.dylib */; };
+		CBF7BCB02EF1E8E80065B9AD /* libquadmath.0.dylib in Frameworks */ = {isa = PBXBuildFile; fileRef = CBF7BCAF2EF1E8E80065B9AD /* libquadmath.0.dylib */; };
+		CBF7BCB12EF1E9220065B9AD /* libquadmath.0.dylib in Embed Libraries */ = {isa = PBXBuildFile; fileRef = CBF7BCAF2EF1E8E80065B9AD /* libquadmath.0.dylib */; settings = {ATTRIBUTES = (CodeSignOnCopy, ); }; };
+		CBF7BCB22EF1E9230065B9AD /* libgfortran.5.dylib in Embed Libraries */ = {isa = PBXBuildFile; fileRef = CBF7BCAD2EF1E8CF0065B9AD /* libgfortran.5.dylib */; settings = {ATTRIBUTES = (CodeSignOnCopy, ); }; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		CB41EA122EF1D5BC0071BE94 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = CB41E9FB2EF1D5BA0071BE94 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = CB41EA022EF1D5BA0071BE94;
+			remoteInfo = fractal;
+		};
+		CB41EA1C2EF1D5BC0071BE94 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = CB41E9FB2EF1D5BA0071BE94 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = CB41EA022EF1D5BA0071BE94;
+			remoteInfo = fractal;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		CBF7BCAA2EF1E6140065B9AD /* Embed Libraries */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 10;
+			files = (
+				CBF7BCAB2EF1E6160065B9AD /* libopencv_imgcodecs.4.12.0.dylib in Embed Libraries */,
+				CBF7BCA92EF1E6140065B9AD /* libopencv_core.4.12.0.dylib in Embed Libraries */,
+				CB08C0B52F3693F100F1549A /* libopencv_imgproc.412.dylib in Embed Libraries */,
+				CB08C0AB2F36878200F1549A /* libgomp.1.dylib in Embed Libraries */,
+				CB08C0A62F36867A00F1549A /* libtbb.12.dylib in Embed Libraries */,
+				CB08C0B72F3693F100F1549A /* libopencv_core.412.dylib in Embed Libraries */,
+				CB08C0A32F36866A00F1549A /* libopenblas.0.dylib in Embed Libraries */,
+				CBF7BCAC2EF1E6170065B9AD /* libopencv_imgproc.4.12.0.dylib in Embed Libraries */,
+				CBF7BCB22EF1E9230065B9AD /* libgfortran.5.dylib in Embed Libraries */,
+				CB08C0B32F3693F100F1549A /* libopencv_imgcodecs.412.dylib in Embed Libraries */,
+				CBF7BCB12EF1E9220065B9AD /* libquadmath.0.dylib in Embed Libraries */,
+				CB08C0AE2F3688B000F1549A /* libgcc_s.1.1.dylib in Embed Libraries */,
+			);
+			name = "Embed Libraries";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		CB08C0A12F36866A00F1549A /* libopenblas.0.dylib */ = {isa = PBXFileReference; lastKnownFileType = "compiled.mach-o.dylib"; path = libopenblas.0.dylib; sourceTree = "<group>"; };
+		CB08C0A42F36867A00F1549A /* libtbb.12.dylib */ = {isa = PBXFileReference; lastKnownFileType = "compiled.mach-o.dylib"; path = libtbb.12.dylib; sourceTree = "<group>"; };
+		CB08C0A92F36878200F1549A /* libgomp.1.dylib */ = {isa = PBXFileReference; lastKnownFileType = "compiled.mach-o.dylib"; path = libgomp.1.dylib; sourceTree = "<group>"; };
+		CB08C0AC2F3688B000F1549A /* libgcc_s.1.1.dylib */ = {isa = PBXFileReference; lastKnownFileType = "compiled.mach-o.dylib"; path = libgcc_s.1.1.dylib; sourceTree = "<group>"; };
+		CB08C0AF2F3693F100F1549A /* libopencv_imgcodecs.412.dylib */ = {isa = PBXFileReference; lastKnownFileType = "compiled.mach-o.dylib"; path = libopencv_imgcodecs.412.dylib; sourceTree = "<group>"; };
+		CB08C0B02F3693F100F1549A /* libopencv_imgproc.412.dylib */ = {isa = PBXFileReference; lastKnownFileType = "compiled.mach-o.dylib"; path = libopencv_imgproc.412.dylib; sourceTree = "<group>"; };
+		CB08C0B12F3693F100F1549A /* libopencv_core.412.dylib */ = {isa = PBXFileReference; lastKnownFileType = "compiled.mach-o.dylib"; path = libopencv_core.412.dylib; sourceTree = "<group>"; };
+		CB41EA032EF1D5BA0071BE94 /* fractal.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = fractal.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		CB41EA112EF1D5BC0071BE94 /* fractalTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = fractalTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		CB41EA1B2EF1D5BC0071BE94 /* fractalUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = fractalUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		CB41EA322EF1D75D0071BE94 /* Untitled.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Untitled.swift; sourceTree = "<group>"; };
+		CB41EA332EF1D78B0071BE94 /* fractal-Bridging-Header.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = "fractal-Bridging-Header.h"; sourceTree = "<group>"; };
+		CB41EA342EF1D78B0071BE94 /* OpenCVWrapper.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = OpenCVWrapper.h; sourceTree = "<group>"; };
+		CB41EA352EF1D78B0071BE94 /* OpenCVWrapper.mm */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.objcpp; path = OpenCVWrapper.mm; sourceTree = "<group>"; };
+		CBF7BCA32EF1E5540065B9AD /* libopencv_core.4.12.0.dylib */ = {isa = PBXFileReference; lastKnownFileType = "compiled.mach-o.dylib"; path = libopencv_core.4.12.0.dylib; sourceTree = "<group>"; };
+		CBF7BCA52EF1E5710065B9AD /* libopencv_imgproc.4.12.0.dylib */ = {isa = PBXFileReference; lastKnownFileType = "compiled.mach-o.dylib"; path = libopencv_imgproc.4.12.0.dylib; sourceTree = "<group>"; };
+		CBF7BCA72EF1E57C0065B9AD /* libopencv_imgcodecs.4.12.0.dylib */ = {isa = PBXFileReference; lastKnownFileType = "compiled.mach-o.dylib"; path = libopencv_imgcodecs.4.12.0.dylib; sourceTree = "<group>"; };
+		CBF7BCAD2EF1E8CF0065B9AD /* libgfortran.5.dylib */ = {isa = PBXFileReference; lastKnownFileType = "compiled.mach-o.dylib"; path = libgfortran.5.dylib; sourceTree = "<group>"; };
+		CBF7BCAF2EF1E8E80065B9AD /* libquadmath.0.dylib */ = {isa = PBXFileReference; lastKnownFileType = "compiled.mach-o.dylib"; path = libquadmath.0.dylib; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		CB41EA052EF1D5BA0071BE94 /* fractal */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = fractal;
+			sourceTree = "<group>";
+		};
+		CB41EA142EF1D5BC0071BE94 /* fractalTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = fractalTests;
+			sourceTree = "<group>";
+		};
+		CB41EA1E2EF1D5BC0071BE94 /* fractalUITests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = fractalUITests;
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		CB41EA002EF1D5BA0071BE94 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				CBF7BCB02EF1E8E80065B9AD /* libquadmath.0.dylib in Frameworks */,
+				CBF7BCA42EF1E5550065B9AD /* libopencv_core.4.12.0.dylib in Frameworks */,
+				CB08C0A72F36878200F1549A /* libgfortran.5.dylib in Frameworks */,
+				CB08C0B22F3693F100F1549A /* libopencv_imgcodecs.412.dylib in Frameworks */,
+				CB08C0B42F3693F100F1549A /* libopencv_imgproc.412.dylib in Frameworks */,
+				CB08C0A82F36878200F1549A /* libquadmath.0.dylib in Frameworks */,
+				CB08C0A52F36867A00F1549A /* libtbb.12.dylib in Frameworks */,
+				CB08C0AD2F3688B000F1549A /* libgcc_s.1.1.dylib in Frameworks */,
+				CB08C0A22F36866A00F1549A /* libopenblas.0.dylib in Frameworks */,
+				CB08C0AA2F36878200F1549A /* libgomp.1.dylib in Frameworks */,
+				CBF7BCA82EF1E57C0065B9AD /* libopencv_imgcodecs.4.12.0.dylib in Frameworks */,
+				CBF7BCAE2EF1E8CF0065B9AD /* libgfortran.5.dylib in Frameworks */,
+				CBF7BCA62EF1E5710065B9AD /* libopencv_imgproc.4.12.0.dylib in Frameworks */,
+				CB08C0B62F3693F100F1549A /* libopencv_core.412.dylib in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		CB41EA0E2EF1D5BC0071BE94 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		CB41EA182EF1D5BC0071BE94 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		CB08C0A02F36866A00F1549A /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				CB08C0B12F3693F100F1549A /* libopencv_core.412.dylib */,
+				CB08C0AF2F3693F100F1549A /* libopencv_imgcodecs.412.dylib */,
+				CB08C0B02F3693F100F1549A /* libopencv_imgproc.412.dylib */,
+				CB08C0AC2F3688B000F1549A /* libgcc_s.1.1.dylib */,
+				CB08C0A92F36878200F1549A /* libgomp.1.dylib */,
+				CB08C0A42F36867A00F1549A /* libtbb.12.dylib */,
+				CB08C0A12F36866A00F1549A /* libopenblas.0.dylib */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		CB41E9FA2EF1D5BA0071BE94 = {
+			isa = PBXGroup;
+			children = (
+				CB41EA342EF1D78B0071BE94 /* OpenCVWrapper.h */,
+				CB41EA352EF1D78B0071BE94 /* OpenCVWrapper.mm */,
+				CB41EA322EF1D75D0071BE94 /* Untitled.swift */,
+				CB41EA052EF1D5BA0071BE94 /* fractal */,
+				CB41EA142EF1D5BC0071BE94 /* fractalTests */,
+				CB41EA1E2EF1D5BC0071BE94 /* fractalUITests */,
+				CB41EA042EF1D5BA0071BE94 /* Products */,
+				CB41EA332EF1D78B0071BE94 /* fractal-Bridging-Header.h */,
+				CBF7BCA32EF1E5540065B9AD /* libopencv_core.4.12.0.dylib */,
+				CBF7BCA52EF1E5710065B9AD /* libopencv_imgproc.4.12.0.dylib */,
+				CBF7BCA72EF1E57C0065B9AD /* libopencv_imgcodecs.4.12.0.dylib */,
+				CBF7BCAD2EF1E8CF0065B9AD /* libgfortran.5.dylib */,
+				CBF7BCAF2EF1E8E80065B9AD /* libquadmath.0.dylib */,
+				CB08C0A02F36866A00F1549A /* Frameworks */,
+			);
+			sourceTree = "<group>";
+		};
+		CB41EA042EF1D5BA0071BE94 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				CB41EA032EF1D5BA0071BE94 /* fractal.app */,
+				CB41EA112EF1D5BC0071BE94 /* fractalTests.xctest */,
+				CB41EA1B2EF1D5BC0071BE94 /* fractalUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		CB41EA022EF1D5BA0071BE94 /* fractal */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = CB41EA252EF1D5BC0071BE94 /* Build configuration list for PBXNativeTarget "fractal" */;
+			buildPhases = (
+				CB41E9FF2EF1D5BA0071BE94 /* Sources */,
+				CB41EA002EF1D5BA0071BE94 /* Frameworks */,
+				CB41EA012EF1D5BA0071BE94 /* Resources */,
+				CBF7BCAA2EF1E6140065B9AD /* Embed Libraries */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				CB41EA052EF1D5BA0071BE94 /* fractal */,
+			);
+			name = fractal;
+			packageProductDependencies = (
+			);
+			productName = fractal;
+			productReference = CB41EA032EF1D5BA0071BE94 /* fractal.app */;
+			productType = "com.apple.product-type.application";
+		};
+		CB41EA102EF1D5BC0071BE94 /* fractalTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = CB41EA282EF1D5BC0071BE94 /* Build configuration list for PBXNativeTarget "fractalTests" */;
+			buildPhases = (
+				CB41EA0D2EF1D5BC0071BE94 /* Sources */,
+				CB41EA0E2EF1D5BC0071BE94 /* Frameworks */,
+				CB41EA0F2EF1D5BC0071BE94 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				CB41EA132EF1D5BC0071BE94 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				CB41EA142EF1D5BC0071BE94 /* fractalTests */,
+			);
+			name = fractalTests;
+			packageProductDependencies = (
+			);
+			productName = fractalTests;
+			productReference = CB41EA112EF1D5BC0071BE94 /* fractalTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		CB41EA1A2EF1D5BC0071BE94 /* fractalUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = CB41EA2B2EF1D5BC0071BE94 /* Build configuration list for PBXNativeTarget "fractalUITests" */;
+			buildPhases = (
+				CB41EA172EF1D5BC0071BE94 /* Sources */,
+				CB41EA182EF1D5BC0071BE94 /* Frameworks */,
+				CB41EA192EF1D5BC0071BE94 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				CB41EA1D2EF1D5BC0071BE94 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				CB41EA1E2EF1D5BC0071BE94 /* fractalUITests */,
+			);
+			name = fractalUITests;
+			packageProductDependencies = (
+			);
+			productName = fractalUITests;
+			productReference = CB41EA1B2EF1D5BC0071BE94 /* fractalUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		CB41E9FB2EF1D5BA0071BE94 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1640;
+				LastUpgradeCheck = 1640;
+				TargetAttributes = {
+					CB41EA022EF1D5BA0071BE94 = {
+						CreatedOnToolsVersion = 16.4;
+						LastSwiftMigration = 1640;
+					};
+					CB41EA102EF1D5BC0071BE94 = {
+						CreatedOnToolsVersion = 16.4;
+						TestTargetID = CB41EA022EF1D5BA0071BE94;
+					};
+					CB41EA1A2EF1D5BC0071BE94 = {
+						CreatedOnToolsVersion = 16.4;
+						TestTargetID = CB41EA022EF1D5BA0071BE94;
+					};
+				};
+			};
+			buildConfigurationList = CB41E9FE2EF1D5BA0071BE94 /* Build configuration list for PBXProject "fractal" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+				tr,
+			);
+			mainGroup = CB41E9FA2EF1D5BA0071BE94;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = CB41EA042EF1D5BA0071BE94 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				CB41EA022EF1D5BA0071BE94 /* fractal */,
+				CB41EA102EF1D5BC0071BE94 /* fractalTests */,
+				CB41EA1A2EF1D5BC0071BE94 /* fractalUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		CB41EA012EF1D5BA0071BE94 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		CB41EA0F2EF1D5BC0071BE94 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		CB41EA192EF1D5BC0071BE94 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		CB41E9FF2EF1D5BA0071BE94 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				CB41EA372EF1D78B0071BE94 /* Untitled.swift in Sources */,
+				CB41EA362EF1D78B0071BE94 /* OpenCVWrapper.mm in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		CB41EA0D2EF1D5BC0071BE94 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		CB41EA172EF1D5BC0071BE94 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		CB41EA132EF1D5BC0071BE94 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = CB41EA022EF1D5BA0071BE94 /* fractal */;
+			targetProxy = CB41EA122EF1D5BC0071BE94 /* PBXContainerItemProxy */;
+		};
+		CB41EA1D2EF1D5BC0071BE94 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = CB41EA022EF1D5BA0071BE94 /* fractal */;
+			targetProxy = CB41EA1C2EF1D5BC0071BE94 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		CB41EA232EF1D5BC0071BE94 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MACOSX_DEPLOYMENT_TARGET = 15.5;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		CB41EA242EF1D5BC0071BE94 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MACOSX_DEPLOYMENT_TARGET = 15.5;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+			};
+			name = Release;
+		};
+		CB41EA262EF1D5BC0071BE94 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CLANG_CXX_LANGUAGE_STANDARD = "c++17";
+				CLANG_ENABLE_MODULES = NO;
+				CODE_SIGN_ENTITLEMENTS = fractal/fractal.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_PREVIEWS = YES;
+				FRAMEWORK_SEARCH_PATHS = (
+					"$(inherited)",
+					"$(PROJECT_DIR)/fractalUITests",
+				);
+				GCC_INPUT_FILETYPE = sourcecode.cpp.objcpp;
+				GENERATE_INFOPLIST_FILE = YES;
+				HEADER_SEARCH_PATHS = /opt/homebrew/include/opencv4;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				LIBRARY_SEARCH_PATHS = (
+					/opt/homebrew/lib,
+					"$(PROJECT_DIR)",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.fractal.fractal;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				REGISTER_APP_GROUPS = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_OBJC_BRIDGING_HEADER = "fractal-Bridging-Header.h";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		CB41EA272EF1D5BC0071BE94 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CLANG_CXX_LANGUAGE_STANDARD = "c++17";
+				CLANG_ENABLE_MODULES = NO;
+				CODE_SIGN_ENTITLEMENTS = fractal/fractal.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_PREVIEWS = YES;
+				FRAMEWORK_SEARCH_PATHS = (
+					"$(inherited)",
+					"$(PROJECT_DIR)/fractalUITests",
+				);
+				GCC_INPUT_FILETYPE = sourcecode.cpp.objcpp;
+				GENERATE_INFOPLIST_FILE = YES;
+				HEADER_SEARCH_PATHS = /opt/homebrew/include/opencv4;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				LIBRARY_SEARCH_PATHS = (
+					/opt/homebrew/lib,
+					"$(PROJECT_DIR)",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.fractal.fractal;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				REGISTER_APP_GROUPS = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_OBJC_BRIDGING_HEADER = "fractal-Bridging-Header.h";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		CB41EA292EF1D5BC0071BE94 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 15.5;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.fractal.fractalTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/fractal.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/fractal";
+			};
+			name = Debug;
+		};
+		CB41EA2A2EF1D5BC0071BE94 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 15.5;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.fractal.fractalTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/fractal.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/fractal";
+			};
+			name = Release;
+		};
+		CB41EA2C2EF1D5BC0071BE94 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.fractal.fractalUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TEST_TARGET_NAME = fractal;
+			};
+			name = Debug;
+		};
+		CB41EA2D2EF1D5BC0071BE94 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.fractal.fractalUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TEST_TARGET_NAME = fractal;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		CB41E9FE2EF1D5BA0071BE94 /* Build configuration list for PBXProject "fractal" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				CB41EA232EF1D5BC0071BE94 /* Debug */,
+				CB41EA242EF1D5BC0071BE94 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		CB41EA252EF1D5BC0071BE94 /* Build configuration list for PBXNativeTarget "fractal" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				CB41EA262EF1D5BC0071BE94 /* Debug */,
+				CB41EA272EF1D5BC0071BE94 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		CB41EA282EF1D5BC0071BE94 /* Build configuration list for PBXNativeTarget "fractalTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				CB41EA292EF1D5BC0071BE94 /* Debug */,
+				CB41EA2A2EF1D5BC0071BE94 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		CB41EA2B2EF1D5BC0071BE94 /* Build configuration list for PBXNativeTarget "fractalUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				CB41EA2C2EF1D5BC0071BE94 /* Debug */,
+				CB41EA2D2EF1D5BC0071BE94 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = CB41E9FB2EF1D5BA0071BE94 /* Project object */;
+}
